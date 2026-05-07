@@ -1,0 +1,293 @@
+[
+  {
+    "id": "ins-001",
+    "slug": "paris-spring",
+    "destination": "Paris",
+    "region": "Western Europe",
+    "bestSeason": "SPRING",
+    "title": [
+      {"locale": "en", "value": "Paris in Bloom"},
+      {"locale": "fr", "value": "Paris en fleurs"},
+      {"locale": "es", "value": "París en flor"}
+    ],
+    "story": [{"locale": "en", "value": "Markets, gardens, and the world's best terraces, set against the soft light of April."}],
+    "heroImage": {
+      "id": "img-ins-paris",
+      "url": "https://content.luxehotels.example/inspirations/paris-spring.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/inspirations/paris-spring.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Paris cherry blossoms"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "highlights": [
+      [{"locale": "en", "value": "Marché Bastille at sunrise"}],
+      [{"locale": "en", "value": "Walk the Promenade Plantée"}],
+      [{"locale": "en", "value": "Dinner at Septime"}]
+    ],
+    "suggestedHotelIds": ["prop-paris-001"],
+    "fromPriceUsd": {"amount": "4500.00", "currency": "USD"},
+    "durationDays": 4,
+    "updatedAt": "2026-03-27T12:00:00Z"
+  },
+  {
+    "id": "ins-002",
+    "slug": "tokyo-cherry-blossoms",
+    "destination": "Tokyo",
+    "region": "East Asia",
+    "bestSeason": "SPRING",
+    "title": [{"locale": "en", "value": "Hanami in Tokyo"}],
+    "story": [{"locale": "en", "value": "Two weeks of cherry blossoms, and the rituals that surround them."}],
+    "heroImage": {
+      "id": "img-ins-tokyo",
+      "url": "https://content.luxehotels.example/inspirations/tokyo-spring.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/inspirations/tokyo-spring.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Cherry blossoms in Ueno Park"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "highlights": [
+      [{"locale": "en", "value": "Ueno Park hanami picnic"}],
+      [{"locale": "en", "value": "Yanaka tea ceremony"}],
+      [{"locale": "en", "value": "Sunset at Tokyo Tower"}]
+    ],
+    "suggestedHotelIds": ["prop-tokyo-001"],
+    "fromPriceUsd": {"amount": "6800.00", "currency": "USD"},
+    "durationDays": 6,
+    "updatedAt": "2026-04-06T12:00:00Z"
+  },
+  {
+    "id": "ins-003",
+    "slug": "dubai-desert-winter",
+    "destination": "Dubai",
+    "region": "Middle East",
+    "bestSeason": "WINTER",
+    "title": [{"locale": "en", "value": "Dubai's Desert Winter"}],
+    "story": [{"locale": "en", "value": "Desert mornings and rooftop nights — Dubai shines brightest from November to February."}],
+    "heroImage": {
+      "id": "img-ins-dubai",
+      "url": "https://content.luxehotels.example/inspirations/dubai-winter.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/inspirations/dubai-winter.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Atlantis Royal across the bay"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "highlights": [
+      [{"locale": "en", "value": "Sunrise dune drive"}],
+      [{"locale": "en", "value": "Dinner at Sky Terrace"}],
+      [{"locale": "en", "value": "Spa morning at Atlantis"}]
+    ],
+    "suggestedHotelIds": ["prop-dubai-001"],
+    "fromPriceUsd": {"amount": "8200.00", "currency": "USD"},
+    "durationDays": 5,
+    "updatedAt": "2026-04-16T12:00:00Z"
+  },
+  {
+    "id": "ins-004",
+    "slug": "manhattan-fall-weekend",
+    "destination": "New York",
+    "region": "North America",
+    "bestSeason": "FALL",
+    "title": [{"locale": "en", "value": "A Manhattan Fall Weekend"}],
+    "story": [{"locale": "en", "value": "Three days of art, theater, and the best season the city offers."}],
+    "heroImage": {
+      "id": "img-ins-nyc",
+      "url": "https://content.luxehotels.example/inspirations/nyc-fall.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/inspirations/nyc-fall.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Central Park in autumn"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "highlights": [
+      [{"locale": "en", "value": "MoMA Friday late hours"}],
+      [{"locale": "en", "value": "Broadway opening night"}],
+      [{"locale": "en", "value": "Brunch at Café Boulud"}]
+    ],
+    "suggestedHotelIds": ["prop-nyc-001"],
+    "fromPriceUsd": {"amount": "5400.00", "currency": "USD"},
+    "durationDays": 3,
+    "updatedAt": "2026-04-11T12:00:00Z"
+  },
+  {
+    "id": "ins-005",
+    "slug": "london-yearround",
+    "destination": "London",
+    "region": "Western Europe",
+    "bestSeason": "YEAR_ROUND",
+    "title": [{"locale": "en", "value": "London, Beyond the Postcards"}],
+    "story": [{"locale": "en", "value": "Inside the markets, mews, and members' clubs that locals call home."}],
+    "heroImage": {
+      "id": "img-ins-london",
+      "url": "https://content.luxehotels.example/inspirations/london.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/inspirations/london.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Foggy morning over the Thames"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "highlights": [
+      [{"locale": "en", "value": "Borough Market breakfast"}],
+      [{"locale": "en", "value": "Soho gallery walk"}],
+      [{"locale": "en", "value": "West End ovation"}]
+    ],
+    "suggestedHotelIds": ["prop-london-001"],
+    "fromPriceUsd": {"amount": "4200.00", "currency": "GBP"},
+    "durationDays": 4,
+    "updatedAt": "2026-03-17T12:00:00Z"
+  },
+  {
+    "id": "ins-006",
+    "slug": "paris-summer-terraces",
+    "destination": "Paris",
+    "region": "Western Europe",
+    "bestSeason": "SUMMER",
+    "title": [{"locale": "en", "value": "Paris on the Seine"},
+              {"locale": "fr", "value": "Paris sur la Seine"}],
+    "story": [{"locale": "en", "value": "Long evenings, riverside dinners, and the terraces locals reserve in May for August."}],
+    "heroImage": {
+      "id": "img-ins-paris-summer",
+      "url": "https://content.luxehotels.example/inspirations/paris-summer.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/inspirations/paris-summer.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Seine bridge at dusk"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "highlights": [
+      [{"locale": "en", "value": "Sunset apéro on the Île Saint-Louis"}],
+      [{"locale": "en", "value": "Rooftop dinner at Bonnie"}],
+      [{"locale": "en", "value": "Late picnic in Buttes-Chaumont"}]
+    ],
+    "suggestedHotelIds": ["prop-paris-001"],
+    "fromPriceUsd": {"amount": "5200.00", "currency": "EUR"},
+    "durationDays": 5,
+    "updatedAt": "2026-04-30T12:00:00Z"
+  },
+  {
+    "id": "ins-007",
+    "slug": "london-christmas",
+    "destination": "London",
+    "region": "Western Europe",
+    "bestSeason": "WINTER",
+    "title": [{"locale": "en", "value": "London at Christmas"}],
+    "story": [{"locale": "en", "value": "Lights along Regent Street, mulled wine in Mayfair, and the city's quietest holiday season for those who know."}],
+    "heroImage": {
+      "id": "img-ins-london-xmas",
+      "url": "https://content.luxehotels.example/inspirations/london-xmas.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/inspirations/london-xmas.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Christmas lights on Regent Street"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "highlights": [
+      [{"locale": "en", "value": "Christmas eve at Claridge's bar"}],
+      [{"locale": "en", "value": "Boxing Day in Hyde Park"}],
+      [{"locale": "en", "value": "New Year's at the South Bank"}]
+    ],
+    "suggestedHotelIds": ["prop-london-001"],
+    "fromPriceUsd": {"amount": "5800.00", "currency": "GBP"},
+    "durationDays": 5,
+    "updatedAt": "2026-02-19T12:00:00Z"
+  },
+  {
+    "id": "ins-008",
+    "slug": "tokyo-momiji",
+    "destination": "Tokyo",
+    "region": "East Asia",
+    "bestSeason": "FALL",
+    "title": [{"locale": "en", "value": "Tokyo's Maple Season"}],
+    "story": [{"locale": "en", "value": "Three weeks every November when Tokyo's gardens turn impossibly red and the city slows down to look."}],
+    "heroImage": {
+      "id": "img-ins-tokyo-fall",
+      "url": "https://content.luxehotels.example/inspirations/tokyo-fall.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/inspirations/tokyo-fall.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Maple leaves at Rikugien"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "highlights": [
+      [{"locale": "en", "value": "Rikugien Garden after sunset"}],
+      [{"locale": "en", "value": "Kaiseki at Kohaku"}],
+      [{"locale": "en", "value": "Late tea at Hotel New Otani"}]
+    ],
+    "suggestedHotelIds": ["prop-tokyo-001"],
+    "fromPriceUsd": {"amount": "7100.00", "currency": "USD"},
+    "durationDays": 6,
+    "updatedAt": "2026-04-02T12:00:00Z"
+  },
+  {
+    "id": "ins-009",
+    "slug": "dubai-romance",
+    "destination": "Dubai",
+    "region": "Middle East",
+    "bestSeason": "YEAR_ROUND",
+    "title": [{"locale": "en", "value": "Dubai for Lovers"}],
+    "story": [{"locale": "en", "value": "A four-day escape built around the city's quietest views — sunset over the Palm, dinner in the desert, breakfast in the sky."}],
+    "heroImage": {
+      "id": "img-ins-dubai-romance",
+      "url": "https://content.luxehotels.example/inspirations/dubai-romance.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/inspirations/dubai-romance.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Couple at desert sunset"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "highlights": [
+      [{"locale": "en", "value": "Private desert dinner at Al Maha"}],
+      [{"locale": "en", "value": "Sunrise hot-air balloon"}],
+      [{"locale": "en", "value": "Skyline dinner at Atmosphere"}]
+    ],
+    "suggestedHotelIds": ["prop-dubai-001"],
+    "fromPriceUsd": {"amount": "9400.00", "currency": "USD"},
+    "durationDays": 4,
+    "updatedAt": "2026-03-08T12:00:00Z"
+  },
+  {
+    "id": "ins-010",
+    "slug": "manhattan-shopping-weekend",
+    "destination": "New York",
+    "region": "North America",
+    "bestSeason": "FALL",
+    "title": [{"locale": "en", "value": "Manhattan Shopping Weekend"}],
+    "story": [{"locale": "en", "value": "From Soho to the Upper East Side: a curated route through the addresses that change every season, and the ones that don't."}],
+    "heroImage": {
+      "id": "img-ins-nyc-shop",
+      "url": "https://content.luxehotels.example/inspirations/nyc-shopping.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/inspirations/nyc-shopping.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Madison Avenue at dusk"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "highlights": [
+      [{"locale": "en", "value": "Bergdorf private appointment"}],
+      [{"locale": "en", "value": "Soho boutique loop"}],
+      [{"locale": "en", "value": "Vintage on Bleecker"}]
+    ],
+    "suggestedHotelIds": ["prop-nyc-001"],
+    "fromPriceUsd": {"amount": "4900.00", "currency": "USD"},
+    "durationDays": 3,
+    "updatedAt": "2026-03-31T12:00:00Z"
+  },
+  {
+    "id": "ins-011",
+    "slug": "cotswolds-family-summer",
+    "destination": "London",
+    "region": "Western Europe",
+    "bestSeason": "SUMMER",
+    "title": [{"locale": "en", "value": "Cotswolds Family Summer"}],
+    "story": [{"locale": "en", "value": "Long English afternoons, slow rivers, and dinner at the kind of pub the kids will tell their kids about."}],
+    "heroImage": {
+      "id": "img-ins-cotswolds-fam",
+      "url": "https://content.luxehotels.example/inspirations/cotswolds-family.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/inspirations/cotswolds-family.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Children on a stone bridge"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "highlights": [
+      [{"locale": "en", "value": "Bibury river walk"}],
+      [{"locale": "en", "value": "Picnic at Snowshill Manor"}],
+      [{"locale": "en", "value": "Sheep-shearing day at Daylesford"}]
+    ],
+    "suggestedHotelIds": ["prop-london-001"],
+    "fromPriceUsd": {"amount": "3800.00", "currency": "GBP"},
+    "durationDays": 5,
+    "updatedAt": "2026-04-25T12:00:00Z"
+  }
+]

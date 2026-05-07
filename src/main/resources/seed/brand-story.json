@@ -1,0 +1,49 @@
+{
+  "id": "brand-story-001",
+  "headline": [{"locale": "en", "value": "Luxe International — Where Quiet Meets Craft"}],
+  "subheadline": [{"locale": "en", "value": "Twelve cities. One philosophy. Anchored in place, devoted to craft."}],
+  "body": [{"locale": "en", "value": "From a single hotel on the Île Saint-Louis in 1957, Luxe has grown to twelve cities across four continents — but the philosophy has never moved. ..."}],
+  "pillars": [
+    {
+      "code": "CRAFT",
+      "iconKey": "hand",
+      "title": [
+        {"locale": "en", "value": "Craft Without Compromise"},
+        {"locale": "fr", "value": "Le métier sans compromis"},
+        {"locale": "es", "value": "Oficio sin concesiones"}
+      ],
+      "body": [{"locale": "en", "value": "Every detail at every Luxe property reflects 1,000 small decisions made in service of the guest."}]
+    },
+    {
+      "code": "PLACE",
+      "iconKey": "compass",
+      "title": [
+        {"locale": "en", "value": "Devotion to Place"},
+        {"locale": "fr", "value": "Dévouement au lieu"},
+        {"locale": "es", "value": "Devoción al lugar"}
+      ],
+      "body": [{"locale": "en", "value": "Each hotel speaks the language of its city — its history, its rituals, its people."}]
+    },
+    {
+      "code": "QUIET",
+      "iconKey": "leaf",
+      "title": [
+        {"locale": "en", "value": "The Power of Quiet"},
+        {"locale": "fr", "value": "La force du silence"},
+        {"locale": "es", "value": "El poder del silencio"}
+      ],
+      "body": [{"locale": "en", "value": "True luxury is the absence of noise — visual, audible, and emotional."}]
+    }
+  ],
+  "heroImage": {
+    "id": "img-brand",
+    "url": "https://content.luxehotels.example/brand/hero.jpg",
+    "thumbnailUrl": "https://content.luxehotels.example/brand/hero.jpg?w=480",
+    "alt": [{"locale": "en", "value": "Luxe Paris facade at dusk"}],
+    "type": "PHOTO",
+    "width": 1920,
+    "height": 1080
+  },
+  "filmUrl": "https://content.luxehotels.example/brand/film.mp4",
+  "updatedAt": "2026-01-06T12:00:00Z"
+}

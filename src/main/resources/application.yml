@@ -1,0 +1,22 @@
+server:
+  port: ${PORT:7006}
+  threads:
+    virtual:
+      enabled: true
+
+spring:
+  application:
+    name: luxe-hotels-content-api
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    default-property-inclusion: non_null
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always

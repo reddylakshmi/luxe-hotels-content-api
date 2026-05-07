@@ -1,0 +1,87 @@
+[
+  {
+    "id": "col-spring",
+    "slug": "spring-2026",
+    "title": [{"locale": "en", "value": "Spring 2026 Collection"}],
+    "description": [{"locale": "en", "value": "A curated mix of articles, inspirations, and offers for the season ahead."}],
+    "heroImage": {
+      "id": "img-cotswolds-01",
+      "url": "https://content.luxehotels.example/articles/cotswolds.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/cotswolds.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Cotswolds village in summer"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "articleIds": ["art-001", "art-005", "art-014"],
+    "inspirationIds": ["ins-001", "ins-002", "ins-006"],
+    "spotlightIds": ["dl-001", "dl-004"],
+    "updatedAt": "2026-04-21T10:00:00Z"
+  },
+  {
+    "id": "col-wellness",
+    "slug": "wellness-collection",
+    "title": [{"locale": "en", "value": "The Wellness Collection"}],
+    "description": [{"locale": "en", "value": "Stories, destinations, and offers for travelers in search of stillness."}],
+    "heroImage": {
+      "id": "img-wellness-01",
+      "url": "https://content.luxehotels.example/articles/wellness.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/wellness.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Spa pool at dawn"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "articleIds": ["art-003", "art-012", "art-016"],
+    "inspirationIds": ["ins-002", "ins-005"],
+    "spotlightIds": ["dl-003"],
+    "updatedAt": "2026-04-29T10:00:00Z"
+  },
+  {
+    "id": "col-citybreak",
+    "slug": "weekend-city-breaks",
+    "title": [{"locale": "en", "value": "Weekend City Breaks"}],
+    "description": [{"locale": "en", "value": "Three- to four-day getaways in our flagship city hotels."}],
+    "heroImage": {
+      "id": "img-nyc-01",
+      "url": "https://content.luxehotels.example/articles/nyc-night.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/nyc-night.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Manhattan skyline at midnight"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "articleIds": ["art-001", "art-006", "art-009", "art-011"],
+    "inspirationIds": ["ins-004", "ins-005", "ins-010"],
+    "spotlightIds": ["dl-004", "dl-006"],
+    "updatedAt": "2026-05-05T10:00:00Z"
+  },
+  {
+    "id": "col-romance",
+    "slug": "romance-collection",
+    "title": [{"locale": "en", "value": "The Romance Collection"}],
+    "description": [{"locale": "en", "value": "Quiet weekends, candlelit dinners, and the suites that make them possible."}],
+    "heroImage": {
+      "id": "img-paris-anniv-01",
+      "url": "https://content.luxehotels.example/articles/paris-anniv.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/paris-anniv.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Couple on Pont des Arts at sunset"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "articleIds": ["art-001", "art-007"],
+    "inspirationIds": ["ins-001", "ins-009"],
+    "spotlightIds": ["dl-001", "dl-008"],
+    "updatedAt": "2026-04-18T10:00:00Z"
+  },
+  {
+    "id": "col-family",
+    "slug": "family-travel",
+    "title": [{"locale": "en", "value": "Family Travel"}],
+    "description": [{"locale": "en", "value": "Where to take the kids, what to leave to chance, and the addresses that work for everyone."}],
+    "heroImage": {
+      "id": "img-family-cotswolds-01",
+      "url": "https://content.luxehotels.example/articles/cotswolds-family.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/cotswolds-family.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Children on a stone bridge"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "articleIds": ["art-005", "art-010"],
+    "inspirationIds": ["ins-011"],
+    "spotlightIds": ["dl-002", "dl-007"],
+    "updatedAt": "2026-04-26T10:00:00Z"
+  }
+]

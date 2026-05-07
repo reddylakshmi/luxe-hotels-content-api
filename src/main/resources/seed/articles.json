@@ -1,0 +1,481 @@
+[
+  {
+    "id": "art-001",
+    "slug": "paris-by-night",
+    "category": "DESTINATION",
+    "status": "PUBLISHED",
+    "title": [
+      {"locale": "en", "value": "Paris After Dark: A Curator's Guide"},
+      {"locale": "fr", "value": "Paris la nuit : le guide d'un connaisseur"},
+      {"locale": "es", "value": "París de noche: la guía del experto"}
+    ],
+    "subtitle": [
+      {"locale": "en", "value": "Twilight bistros, jazz cellars, and rooftop views"},
+      {"locale": "fr", "value": "Bistros, caves de jazz et vues sur les toits"},
+      {"locale": "es", "value": "Bistrós, sótanos de jazz y vistas desde la azotea"}
+    ],
+    "body": [
+      {"locale": "en", "value": "Paris reveals its quietest secrets after the last metro. From a candle-lit terrace overlooking Notre-Dame to an unmarked jazz cave in the Marais, the night belongs to those who know where to look. ..."},
+      {"locale": "fr", "value": "Paris révèle ses secrets les plus calmes après le dernier métro. ..."},
+      {"locale": "es", "value": "París revela sus secretos más íntimos tras el último metro. ..."}
+    ],
+    "excerpt": [
+      {"locale": "en", "value": "A curator's guide to the city's twilight hours."},
+      {"locale": "fr", "value": "Le guide d'un curateur pour les heures crépusculaires."},
+      {"locale": "es", "value": "La guía de un curador para las horas crepusculares."}
+    ],
+    "heroImage": {
+      "id": "img-paris-night-01",
+      "url": "https://content.luxehotels.example/articles/paris-night.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/paris-night.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Lit Eiffel Tower over Seine"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [
+      {
+        "id": "img-paris-night-02",
+        "url": "https://content.luxehotels.example/articles/paris-marais.jpg",
+        "thumbnailUrl": "https://content.luxehotels.example/articles/paris-marais.jpg?w=480",
+        "alt": [{"locale": "en", "value": "Marais alley after rain"}],
+        "type": "PHOTO", "width": 1920, "height": 1080
+      }
+    ],
+    "author": {
+      "id": "auth-001", "name": "Camille Laurent", "role": "Senior Travel Editor",
+      "bio": [{"locale": "en", "value": "Camille has covered luxury travel across 60+ countries."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/camille.jpg"
+    },
+    "tags": ["Paris", "Nightlife", "Romantic"],
+    "relatedHotelIds": ["prop-paris-001"],
+    "readTimeMinutes": 8,
+    "publishedAt": "2026-04-15T10:00:00Z",
+    "updatedAt": "2026-05-04T14:30:00Z"
+  },
+  {
+    "id": "art-002",
+    "slug": "tokyo-omakase-renaissance",
+    "category": "FOOD_AND_WINE",
+    "status": "PUBLISHED",
+    "title": [
+      {"locale": "en", "value": "The Tokyo Omakase Renaissance"},
+      {"locale": "fr", "value": "La renaissance de l'omakase à Tokyo"},
+      {"locale": "es", "value": "El renacimiento del omakase en Tokio"}
+    ],
+    "subtitle": [{"locale": "en", "value": "Twelve-seat counters and the chefs reshaping them"}],
+    "body": [{"locale": "en", "value": "In a city that has long defined sushi excellence, a quiet revolution is taking place at twelve-seat counters from Ginza to Nakameguro. ..."}],
+    "excerpt": [{"locale": "en", "value": "Twelve-seat counters reshape Tokyo's edible storytelling."}],
+    "heroImage": {
+      "id": "img-tokyo-sushi-01",
+      "url": "https://content.luxehotels.example/articles/tokyo-omakase.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/tokyo-omakase.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Omakase counter, Ginza"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "author": {
+      "id": "auth-003", "name": "Sofía Reyes", "role": "Food & Wine Editor",
+      "bio": [{"locale": "en", "value": "Sofía explores Michelin-starred kitchens and hidden bistros alike."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/sofia.jpg"
+    },
+    "tags": ["Tokyo", "Sushi", "Food"],
+    "relatedHotelIds": ["prop-tokyo-001"],
+    "readTimeMinutes": 6,
+    "publishedAt": "2026-03-20T09:00:00Z",
+    "updatedAt": "2026-04-23T16:00:00Z"
+  },
+  {
+    "id": "art-003",
+    "slug": "wellness-without-the-noise",
+    "category": "WELLNESS",
+    "status": "PUBLISHED",
+    "title": [{"locale": "en", "value": "Wellness Without the Noise"}],
+    "subtitle": [{"locale": "en", "value": "Why the next generation of luxury wellness is quiet, slow, and deeply personal"}],
+    "body": [{"locale": "en", "value": "Forget icy plunges and frantic biohacking. The next era of wellness is about doing less, with intention. ..."}],
+    "excerpt": [{"locale": "en", "value": "A new era of luxury wellness — quieter, slower, more personal."}],
+    "heroImage": {
+      "id": "img-wellness-01",
+      "url": "https://content.luxehotels.example/articles/wellness.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/wellness.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Spa pool at dawn"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "author": {
+      "id": "auth-002", "name": "Marcus Chen", "role": "Wellness Correspondent",
+      "bio": [{"locale": "en", "value": "Marcus writes about wellness, mindfulness, and slow travel."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/marcus.jpg"
+    },
+    "tags": ["Wellness", "Spa", "Mindfulness"],
+    "relatedHotelIds": ["prop-paris-001", "prop-tokyo-001"],
+    "readTimeMinutes": 7,
+    "publishedAt": "2026-04-05T08:00:00Z",
+    "updatedAt": "2026-05-01T10:00:00Z"
+  },
+  {
+    "id": "art-004",
+    "slug": "designing-the-desert",
+    "category": "DESIGN",
+    "status": "PUBLISHED",
+    "title": [{"locale": "en", "value": "Designing the Desert: Inside Atlantis Royal"}],
+    "subtitle": [{"locale": "en", "value": "How a flagship hotel translates dunes into living space"}],
+    "body": [{"locale": "en", "value": "Walk into Atlantis Royal at golden hour and you'll feel the desert before you see it. ..."}],
+    "excerpt": [{"locale": "en", "value": "Inside the design language of Atlantis Royal Dubai."}],
+    "heroImage": {
+      "id": "img-design-01",
+      "url": "https://content.luxehotels.example/articles/dubai-design.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/dubai-design.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Atlantis Royal at golden hour"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "author": {
+      "id": "auth-001", "name": "Camille Laurent", "role": "Senior Travel Editor",
+      "bio": [{"locale": "en", "value": "Camille has covered luxury travel across 60+ countries."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/camille.jpg"
+    },
+    "tags": ["Dubai", "Design", "Architecture"],
+    "relatedHotelIds": ["prop-dubai-001"],
+    "readTimeMinutes": 9,
+    "publishedAt": "2026-03-05T11:00:00Z",
+    "updatedAt": "2026-04-15T09:00:00Z"
+  },
+  {
+    "id": "art-005",
+    "slug": "summer-in-the-cotswolds",
+    "category": "DESTINATION",
+    "status": "PUBLISHED",
+    "title": [{"locale": "en", "value": "A Summer in the Cotswolds"}],
+    "subtitle": [{"locale": "en", "value": "Slow Sundays, ancient pubs, and an English garden you'll never want to leave"}],
+    "body": [{"locale": "en", "value": "There is a particular kind of summer that only the Cotswolds can produce. ..."}],
+    "excerpt": [{"locale": "en", "value": "Slow Sundays and gardens you'll never want to leave."}],
+    "heroImage": {
+      "id": "img-cotswolds-01",
+      "url": "https://content.luxehotels.example/articles/cotswolds.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/cotswolds.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Cotswolds village in summer"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "author": {
+      "id": "auth-001", "name": "Camille Laurent", "role": "Senior Travel Editor",
+      "bio": [{"locale": "en", "value": "Camille has covered luxury travel across 60+ countries."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/camille.jpg"
+    },
+    "tags": ["England", "Countryside", "Family"],
+    "relatedHotelIds": ["prop-london-001"],
+    "readTimeMinutes": 5,
+    "publishedAt": "2026-04-22T10:00:00Z",
+    "updatedAt": "2026-05-05T11:00:00Z"
+  },
+  {
+    "id": "art-006",
+    "slug": "manhattan-after-broadway",
+    "category": "DESTINATION",
+    "status": "PUBLISHED",
+    "title": [{"locale": "en", "value": "Manhattan After Broadway"}],
+    "subtitle": [{"locale": "en", "value": "Where New York's late-night curtain calls really happen"}],
+    "body": [{"locale": "en", "value": "The lights of Times Square dim, but the city's most interesting evenings are just beginning two avenues over. ..."}],
+    "excerpt": [{"locale": "en", "value": "Late-night New York, after the curtain falls."}],
+    "heroImage": {
+      "id": "img-nyc-01",
+      "url": "https://content.luxehotels.example/articles/nyc-night.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/nyc-night.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Manhattan skyline at midnight"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "author": {
+      "id": "auth-003", "name": "Sofía Reyes", "role": "Food & Wine Editor",
+      "bio": [{"locale": "en", "value": "Sofía explores Michelin-starred kitchens and hidden bistros alike."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/sofia.jpg"
+    },
+    "tags": ["New York", "Nightlife", "Theater"],
+    "relatedHotelIds": ["prop-nyc-001"],
+    "readTimeMinutes": 6,
+    "publishedAt": "2026-04-28T18:00:00Z",
+    "updatedAt": "2026-05-03T20:00:00Z"
+  },
+  {
+    "id": "art-007",
+    "slug": "an-anniversary-in-paris",
+    "category": "ROMANCE",
+    "status": "PUBLISHED",
+    "title": [
+      {"locale": "en", "value": "An Anniversary Weekend in Paris"},
+      {"locale": "fr", "value": "Un week-end d'anniversaire à Paris"}
+    ],
+    "subtitle": [{"locale": "en", "value": "Three days, two restaurants, and one very small bookshop in Saint-Germain"}],
+    "body": [{"locale": "en", "value": "Some weekends require planning; an anniversary in Paris requires only the right addresses. We mapped them, in walking order. ..."}],
+    "excerpt": [{"locale": "en", "value": "Three perfect days, plotted by someone who's done them before."}],
+    "heroImage": {
+      "id": "img-paris-anniv-01",
+      "url": "https://content.luxehotels.example/articles/paris-anniv.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/paris-anniv.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Couple on Pont des Arts at sunset"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "author": {
+      "id": "auth-001", "name": "Camille Laurent", "role": "Senior Travel Editor",
+      "bio": [{"locale": "en", "value": "Camille has covered luxury travel across 60+ countries."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/camille.jpg"
+    },
+    "tags": ["Paris", "Romance", "Weekend"],
+    "relatedHotelIds": ["prop-paris-001"],
+    "readTimeMinutes": 6,
+    "publishedAt": "2026-02-14T09:00:00Z",
+    "updatedAt": "2026-04-30T12:00:00Z"
+  },
+  {
+    "id": "art-008",
+    "slug": "tokyo-speakeasies-after-hours",
+    "category": "FOOD_AND_WINE",
+    "status": "PUBLISHED",
+    "title": [{"locale": "en", "value": "Tokyo Speakeasies, After Hours"}],
+    "subtitle": [{"locale": "en", "value": "Behind unmarked doors in Ginza, Aoyama, and Shibuya"}],
+    "body": [{"locale": "en", "value": "Tokyo's serious cocktail bars don't advertise. They operate by appointment, by introduction, or by patient knowledge of where the elevators stop. ..."}],
+    "excerpt": [{"locale": "en", "value": "Behind the unmarked doors that define Tokyo cocktail culture."}],
+    "heroImage": {
+      "id": "img-tokyo-bar-01",
+      "url": "https://content.luxehotels.example/articles/tokyo-speakeasy.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/tokyo-speakeasy.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Bartender stirring at a wood counter"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "author": {
+      "id": "auth-003", "name": "Sofía Reyes", "role": "Food & Wine Editor",
+      "bio": [{"locale": "en", "value": "Sofía explores Michelin-starred kitchens and hidden bistros alike."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/sofia.jpg"
+    },
+    "tags": ["Tokyo", "Cocktails", "Nightlife"],
+    "relatedHotelIds": ["prop-tokyo-001"],
+    "readTimeMinutes": 7,
+    "publishedAt": "2026-01-30T19:00:00Z",
+    "updatedAt": "2026-04-12T08:00:00Z"
+  },
+  {
+    "id": "art-009",
+    "slug": "londons-hidden-gallery-mile",
+    "category": "CULTURE",
+    "status": "PUBLISHED",
+    "title": [{"locale": "en", "value": "London's Hidden Gallery Mile"}],
+    "subtitle": [{"locale": "en", "value": "From Cork Street to Dover Street, ten doors that locals know"}],
+    "body": [{"locale": "en", "value": "The famous galleries are easy to find. The interesting ones — half a mile of small, owner-curated spaces — require a different map. ..."}],
+    "excerpt": [{"locale": "en", "value": "A walking guide to ten owner-curated galleries in Mayfair."}],
+    "heroImage": {
+      "id": "img-london-gallery-01",
+      "url": "https://content.luxehotels.example/articles/london-gallery.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/london-gallery.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Gallery interior with single painting"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "author": {
+      "id": "auth-002", "name": "Marcus Chen", "role": "Wellness Correspondent",
+      "bio": [{"locale": "en", "value": "Marcus writes about wellness, mindfulness, and slow travel."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/marcus.jpg"
+    },
+    "tags": ["London", "Art", "Mayfair"],
+    "relatedHotelIds": ["prop-london-001"],
+    "readTimeMinutes": 8,
+    "publishedAt": "2026-02-22T11:00:00Z",
+    "updatedAt": "2026-04-05T13:00:00Z"
+  },
+  {
+    "id": "art-010",
+    "slug": "family-summer-in-the-cotswolds",
+    "category": "FAMILY",
+    "status": "PUBLISHED",
+    "title": [{"locale": "en", "value": "A Family Summer in the Cotswolds"}],
+    "subtitle": [{"locale": "en", "value": "What to plan for the kids, what to leave to chance"}],
+    "body": [{"locale": "en", "value": "The Cotswolds with children is the Cotswolds at its best — there's a rhythm here that families slip into within an hour of arrival. ..."}],
+    "excerpt": [{"locale": "en", "value": "Where to stay, what to skip, and one perfect picnic spot."}],
+    "heroImage": {
+      "id": "img-family-cotswolds-01",
+      "url": "https://content.luxehotels.example/articles/cotswolds-family.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/cotswolds-family.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Children on a stone bridge"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "author": {
+      "id": "auth-001", "name": "Camille Laurent", "role": "Senior Travel Editor",
+      "bio": [{"locale": "en", "value": "Camille has covered luxury travel across 60+ countries."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/camille.jpg"
+    },
+    "tags": ["England", "Family", "Countryside"],
+    "relatedHotelIds": ["prop-london-001"],
+    "readTimeMinutes": 5,
+    "publishedAt": "2026-03-12T08:00:00Z",
+    "updatedAt": "2026-04-22T11:00:00Z"
+  },
+  {
+    "id": "art-011",
+    "slug": "moma-after-dark",
+    "category": "CULTURE",
+    "status": "PUBLISHED",
+    "title": [{"locale": "en", "value": "MoMA After Dark: A Friday Night Itinerary"}],
+    "subtitle": [{"locale": "en", "value": "How to use the museum's late hours like a New Yorker"}],
+    "body": [{"locale": "en", "value": "On Friday evenings, the Museum of Modern Art doesn't close until 9 — and that's when the city's quieter art crowd shows up. ..."}],
+    "excerpt": [{"locale": "en", "value": "Friday nights at MoMA, used the way locals use them."}],
+    "heroImage": {
+      "id": "img-moma-01",
+      "url": "https://content.luxehotels.example/articles/moma-night.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/moma-night.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Modern art gallery at night"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "author": {
+      "id": "auth-003", "name": "Sofía Reyes", "role": "Food & Wine Editor",
+      "bio": [{"locale": "en", "value": "Sofía explores Michelin-starred kitchens and hidden bistros alike."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/sofia.jpg"
+    },
+    "tags": ["New York", "Art", "Friday"],
+    "relatedHotelIds": ["prop-nyc-001"],
+    "readTimeMinutes": 4,
+    "publishedAt": "2026-04-04T19:00:00Z",
+    "updatedAt": "2026-04-26T08:00:00Z"
+  },
+  {
+    "id": "art-012",
+    "slug": "the-spa-directors-top-ten",
+    "category": "WELLNESS",
+    "status": "PUBLISHED",
+    "title": [{"locale": "en", "value": "The Spa Director's Top Ten"}],
+    "subtitle": [{"locale": "en", "value": "Treatments to try once, twice, and never miss"}],
+    "body": [{"locale": "en", "value": "We asked the spa directors at four Luxe properties for their personal top ten — the treatments they recommend to friends, not in print. ..."}],
+    "excerpt": [{"locale": "en", "value": "Off-menu picks from four Luxe spa directors."}],
+    "heroImage": {
+      "id": "img-spa-top10-01",
+      "url": "https://content.luxehotels.example/articles/spa-top10.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/spa-top10.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Spa treatment table with herbs"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "author": {
+      "id": "auth-002", "name": "Marcus Chen", "role": "Wellness Correspondent",
+      "bio": [{"locale": "en", "value": "Marcus writes about wellness, mindfulness, and slow travel."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/marcus.jpg"
+    },
+    "tags": ["Wellness", "Spa", "Insider"],
+    "relatedHotelIds": ["prop-paris-001", "prop-tokyo-001", "prop-dubai-001", "prop-london-001"],
+    "readTimeMinutes": 6,
+    "publishedAt": "2026-03-28T07:00:00Z",
+    "updatedAt": "2026-05-02T09:00:00Z"
+  },
+  {
+    "id": "art-013",
+    "slug": "dubai-through-local-eyes",
+    "category": "DESTINATION",
+    "status": "PUBLISHED",
+    "title": [{"locale": "en", "value": "Dubai Through Local Eyes"}],
+    "subtitle": [{"locale": "en", "value": "Beyond the skyline: where the city's residents actually go"}],
+    "body": [{"locale": "en", "value": "Ask a Dubai local where to spend a Friday afternoon and you won't hear about the brunch buffets. You'll hear about Al Quoz, the Ras al-Khor flamingo lagoon, or a tiny Lebanese kitchen in Karama. ..."}],
+    "excerpt": [{"locale": "en", "value": "Where Dubai locals actually spend their Friday afternoons."}],
+    "heroImage": {
+      "id": "img-dubai-local-01",
+      "url": "https://content.luxehotels.example/articles/dubai-local.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/dubai-local.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Old Dubai souk at golden hour"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "author": {
+      "id": "auth-001", "name": "Camille Laurent", "role": "Senior Travel Editor",
+      "bio": [{"locale": "en", "value": "Camille has covered luxury travel across 60+ countries."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/camille.jpg"
+    },
+    "tags": ["Dubai", "Local", "Off-the-beaten-path"],
+    "relatedHotelIds": ["prop-dubai-001"],
+    "readTimeMinutes": 7,
+    "publishedAt": "2026-02-08T10:00:00Z",
+    "updatedAt": "2026-04-19T15:00:00Z"
+  },
+  {
+    "id": "art-014",
+    "slug": "what-quiet-luxury-really-means",
+    "category": "LUXURY_TRENDS",
+    "status": "PUBLISHED",
+    "title": [{"locale": "en", "value": "What 'Quiet Luxury' Really Means"}],
+    "subtitle": [{"locale": "en", "value": "An honest look at the most overused phrase in travel"}],
+    "body": [{"locale": "en", "value": "The term has been stretched until it means almost nothing. We talked to designers, hoteliers, and a curator about what they actually mean when they say it. ..."}],
+    "excerpt": [{"locale": "en", "value": "What designers actually mean when they say 'quiet luxury'."}],
+    "heroImage": {
+      "id": "img-quiet-luxury-01",
+      "url": "https://content.luxehotels.example/articles/quiet-luxury.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/quiet-luxury.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Minimalist hotel suite"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "author": {
+      "id": "auth-001", "name": "Camille Laurent", "role": "Senior Travel Editor",
+      "bio": [{"locale": "en", "value": "Camille has covered luxury travel across 60+ countries."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/camille.jpg"
+    },
+    "tags": ["Trends", "Design", "Industry"],
+    "relatedHotelIds": ["prop-paris-001"],
+    "readTimeMinutes": 8,
+    "publishedAt": "2026-01-12T09:00:00Z",
+    "updatedAt": "2026-03-30T11:00:00Z"
+  },
+  {
+    "id": "art-015",
+    "slug": "the-pastry-chef-who-came-home",
+    "category": "PEOPLE",
+    "status": "PUBLISHED",
+    "title": [{"locale": "en", "value": "The Pastry Chef Who Came Home"}],
+    "subtitle": [{"locale": "en", "value": "How Adaeze Okafor turned a Mayfair kitchen into the city's most-talked-about table"}],
+    "body": [{"locale": "en", "value": "After fifteen years in Paris, the pastry chef returned to London with one rule: cook only what she remembered eating as a child. ..."}],
+    "excerpt": [{"locale": "en", "value": "A chef returns to London and rewrites the city's pastry rules."}],
+    "heroImage": {
+      "id": "img-chef-01",
+      "url": "https://content.luxehotels.example/articles/london-pastry.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/london-pastry.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Chef plating dessert"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "author": {
+      "id": "auth-003", "name": "Sofía Reyes", "role": "Food & Wine Editor",
+      "bio": [{"locale": "en", "value": "Sofía explores Michelin-starred kitchens and hidden bistros alike."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/sofia.jpg"
+    },
+    "tags": ["London", "Chef", "Pastry"],
+    "relatedHotelIds": ["prop-london-001"],
+    "readTimeMinutes": 9,
+    "publishedAt": "2026-04-10T08:00:00Z",
+    "updatedAt": "2026-05-01T13:00:00Z"
+  },
+  {
+    "id": "art-016",
+    "slug": "zero-waste-wellness-in-tokyo",
+    "category": "SUSTAINABILITY",
+    "status": "DRAFT",
+    "title": [{"locale": "en", "value": "Zero-Waste Wellness in Tokyo"}],
+    "subtitle": [{"locale": "en", "value": "How three spas are quietly redefining the industry"}],
+    "body": [{"locale": "en", "value": "Behind the cypress doors of Tokyo's quietest spas, a different conversation is happening — one about water, packaging, and what 'clean' actually means. ..."}],
+    "excerpt": [{"locale": "en", "value": "Tokyo's quietest spas are redefining what 'clean' means."}],
+    "heroImage": {
+      "id": "img-zero-waste-01",
+      "url": "https://content.luxehotels.example/articles/zero-waste.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/articles/zero-waste.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Bamboo wellness products"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    },
+    "gallery": [],
+    "author": {
+      "id": "auth-002", "name": "Marcus Chen", "role": "Wellness Correspondent",
+      "bio": [{"locale": "en", "value": "Marcus writes about wellness, mindfulness, and slow travel."}],
+      "avatarUrl": "https://content.luxehotels.example/auth/marcus.jpg"
+    },
+    "tags": ["Tokyo", "Sustainability", "Wellness"],
+    "relatedHotelIds": ["prop-tokyo-001"],
+    "readTimeMinutes": 5,
+    "publishedAt": "2026-05-01T10:00:00Z",
+    "updatedAt": "2026-05-05T14:00:00Z"
+  }
+]

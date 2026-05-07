@@ -1,0 +1,193 @@
+[
+  {
+    "id": "dl-001",
+    "slug": "spring-suites",
+    "status": "PUBLISHED",
+    "promoCode": "SPRING25",
+    "discountPercent": 25.0,
+    "validFrom": "2025-03-01",
+    "validTo": "2030-12-31",
+    "applicableHotelIds": ["prop-paris-001", "prop-london-001"],
+    "ctaUrl": "https://luxehotels.example/offers/spring-suites",
+    "title": [
+      {"locale": "en", "value": "Spring Suite Awakening — 25% off"},
+      {"locale": "fr", "value": "Réveil printanier en suite — 25% de réduction"}
+    ],
+    "body": [{"locale": "en", "value": "Step into spring with a 25% reduction on all suites at our European flagships."}],
+    "terms": [{"locale": "en", "value": "Valid for stays through June 30. Subject to availability. Cannot be combined with other offers."}],
+    "cta": [
+      {"locale": "en", "value": "Book Spring Suite"},
+      {"locale": "fr", "value": "Réserver la suite"}
+    ],
+    "heroImage": {
+      "id": "img-deal-spring",
+      "url": "https://content.luxehotels.example/deals/spring-suite.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/deals/spring-suite.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Suite at Le Grand Luxe Paris"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    }
+  },
+  {
+    "id": "dl-002",
+    "slug": "fourth-night-free",
+    "status": "PUBLISHED",
+    "promoCode": "STAY4",
+    "discountPercent": null,
+    "validFrom": "2025-01-01",
+    "validTo": "2030-12-31",
+    "applicableHotelIds": ["prop-tokyo-001", "prop-dubai-001", "prop-nyc-001"],
+    "ctaUrl": "https://luxehotels.example/offers/fourth-night-free",
+    "title": [{"locale": "en", "value": "Stay 4, Pay 3 — A Long Weekend on Us"}],
+    "body": [{"locale": "en", "value": "Book any qualifying rate for four consecutive nights and the fourth is on us."}],
+    "terms": [{"locale": "en", "value": "Promo applied at checkout. Lowest-rate night becomes complimentary."}],
+    "cta": [{"locale": "en", "value": "Plan a Long Weekend"}],
+    "heroImage": {
+      "id": "img-deal-stay4",
+      "url": "https://content.luxehotels.example/deals/stay4.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/deals/stay4.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Concierge at front desk"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    }
+  },
+  {
+    "id": "dl-003",
+    "slug": "wellness-retreat",
+    "status": "DRAFT",
+    "promoCode": null,
+    "discountPercent": 15.0,
+    "validFrom": "2027-01-01",
+    "validTo": "2027-12-31",
+    "applicableHotelIds": ["prop-paris-001", "prop-dubai-001"],
+    "ctaUrl": "https://luxehotels.example/offers/wellness-retreat",
+    "title": [{"locale": "en", "value": "Wellness Retreat — 3 Nights, 15% Off"}],
+    "body": [{"locale": "en", "value": "Three nights of treatments, sound baths, and slow mornings at our flagship spas."}],
+    "terms": [{"locale": "en", "value": "Includes daily breakfast and one signature treatment per night."}],
+    "cta": [{"locale": "en", "value": "Reserve Retreat"}],
+    "heroImage": {
+      "id": "img-deal-wellness",
+      "url": "https://content.luxehotels.example/deals/wellness.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/deals/wellness.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Spa courtyard"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    }
+  },
+  {
+    "id": "dl-004",
+    "slug": "summer-sojourn",
+    "status": "PUBLISHED",
+    "promoCode": "SUMMER10",
+    "discountPercent": 10.0,
+    "validFrom": "2025-05-01",
+    "validTo": "2030-09-30",
+    "applicableHotelIds": ["prop-london-001", "prop-paris-001", "prop-nyc-001"],
+    "ctaUrl": "https://luxehotels.example/offers/summer-sojourn",
+    "title": [{"locale": "en", "value": "Summer Sojourn — 10% off three or more nights"}],
+    "body": [{"locale": "en", "value": "Stay three nights or more at our flagship city hotels through September."}],
+    "terms": [{"locale": "en", "value": "Discount applies to room rate only. Resort fees and taxes excluded."}],
+    "cta": [{"locale": "en", "value": "Plan Summer"}],
+    "heroImage": {
+      "id": "img-deal-summer",
+      "url": "https://content.luxehotels.example/deals/summer-sojourn.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/deals/summer-sojourn.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Rooftop pool at sunset"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    }
+  },
+  {
+    "id": "dl-005",
+    "slug": "member-suite-upgrade",
+    "status": "PUBLISHED",
+    "promoCode": "MEMBER",
+    "discountPercent": null,
+    "validFrom": "2024-01-01",
+    "validTo": "2030-12-31",
+    "applicableHotelIds": ["prop-paris-001", "prop-london-001", "prop-tokyo-001", "prop-dubai-001", "prop-nyc-001"],
+    "ctaUrl": "https://luxehotels.example/offers/member-upgrade",
+    "title": [{"locale": "en", "value": "Loyalty Suite Upgrade — Members Only"}],
+    "body": [{"locale": "en", "value": "Book any deluxe room and we'll upgrade you to the next suite category. Available to silver-tier and above."}],
+    "terms": [{"locale": "en", "value": "Subject to availability at check-in. Members must be signed in to book this rate."}],
+    "cta": [{"locale": "en", "value": "Book Member Rate"}],
+    "heroImage": {
+      "id": "img-deal-member",
+      "url": "https://content.luxehotels.example/deals/member-upgrade.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/deals/member-upgrade.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Suite living room"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    }
+  },
+  {
+    "id": "dl-006",
+    "slug": "last-minute-london",
+    "status": "PUBLISHED",
+    "promoCode": "LASTMIN",
+    "discountPercent": 18.0,
+    "validFrom": "2025-09-01",
+    "validTo": "2030-04-30",
+    "applicableHotelIds": ["prop-london-001"],
+    "ctaUrl": "https://luxehotels.example/offers/last-minute-london",
+    "title": [{"locale": "en", "value": "Last-Minute London — 18% off bookings within 7 days"}],
+    "body": [{"locale": "en", "value": "Stays booked within seven days of arrival receive an automatic 18% reduction at our London flagship."}],
+    "terms": [{"locale": "en", "value": "Non-refundable. Full payment due at booking. Excludes blackout dates."}],
+    "cta": [{"locale": "en", "value": "Book Last-Minute"}],
+    "heroImage": {
+      "id": "img-deal-last-london",
+      "url": "https://content.luxehotels.example/deals/last-minute-london.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/deals/last-minute-london.jpg?w=480",
+      "alt": [{"locale": "en", "value": "London hotel exterior at dusk"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    }
+  },
+  {
+    "id": "dl-007",
+    "slug": "holiday-season-bonus",
+    "status": "PUBLISHED",
+    "promoCode": "HOLIDAY",
+    "discountPercent": null,
+    "validFrom": "2025-11-01",
+    "validTo": "2030-01-15",
+    "applicableHotelIds": ["prop-paris-001", "prop-london-001", "prop-nyc-001"],
+    "ctaUrl": "https://luxehotels.example/offers/holiday-bonus",
+    "title": [
+      {"locale": "en", "value": "Holiday Season Bonus — 10,000 points on every stay"},
+      {"locale": "fr", "value": "Bonus des fêtes — 10 000 points par séjour"}
+    ],
+    "body": [{"locale": "en", "value": "Stay any night between November 1 and January 15 and earn 10,000 bonus loyalty points per booking."}],
+    "terms": [{"locale": "en", "value": "Loyalty membership required. One bonus per booking."}],
+    "cta": [{"locale": "en", "value": "Book Holiday Stay"}],
+    "heroImage": {
+      "id": "img-deal-holiday",
+      "url": "https://content.luxehotels.example/deals/holiday-bonus.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/deals/holiday-bonus.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Hotel lobby with holiday decor"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    }
+  },
+  {
+    "id": "dl-008",
+    "slug": "romantic-getaway",
+    "status": "PUBLISHED",
+    "promoCode": "AMOUR",
+    "discountPercent": 12.0,
+    "validFrom": "2025-01-15",
+    "validTo": "2030-12-31",
+    "applicableHotelIds": ["prop-paris-001", "prop-dubai-001"],
+    "ctaUrl": "https://luxehotels.example/offers/romantic-getaway",
+    "title": [
+      {"locale": "en", "value": "Romantic Getaway — 12% off two-night stays"},
+      {"locale": "fr", "value": "Escapade romantique — 12% de réduction"}
+    ],
+    "body": [{"locale": "en", "value": "Two nights, breakfast in bed, and a private dinner under the stars. 12% off the room rate."}],
+    "terms": [{"locale": "en", "value": "Couples only. Includes one dinner experience per stay."}],
+    "cta": [
+      {"locale": "en", "value": "Plan Getaway"},
+      {"locale": "fr", "value": "Réserver"}
+    ],
+    "heroImage": {
+      "id": "img-deal-romantic",
+      "url": "https://content.luxehotels.example/deals/romantic-getaway.jpg",
+      "thumbnailUrl": "https://content.luxehotels.example/deals/romantic-getaway.jpg?w=480",
+      "alt": [{"locale": "en", "value": "Candlelit dinner table"}],
+      "type": "PHOTO", "width": 1920, "height": 1080
+    }
+  }
+]
